@@ -265,7 +265,6 @@ const draw=()=>{
     <div class="logo"><img src="${img}" alt="${esc(n)}" loading="lazy" onerror="var s=document.createElement('strong');s.textContent=this.alt;this.replaceWith(s)"></div>
     <small>${esc(C[c])}</small>
     ${cat?`<a href="${sp+cat}" target="_blank" rel="noopener">Consulter le catalogue →</a>`:'<span class="soon">Catalogue sur demande</span>'}
-    ${site?`<a href="${site}" target="_blank" rel="noopener">Site du fabricant →</a>`:''}
   </article>`).join('');
 };
 tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){cur=b.dataset.k;draw()}});
