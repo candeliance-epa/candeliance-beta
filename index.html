@@ -24,7 +24,8 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 header{position:sticky;top:0;z-index:10;background:rgba(11,22,38,.94);backdrop-filter:blur(8px);color:#fff}
 .nav{display:flex;align-items:center;gap:16px;max-width:1200px;margin:0 auto;padding:10px max(5vw,16px)}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 19px Sora,sans-serif;margin-right:auto}
-.brand img{height:40px;width:auto;background:#fff;border-radius:6px;padding:3px 6px}
+.brand img{height:64px;width:auto;background:#fff;border-radius:10px;padding:6px 14px}
+@media(max-width:600px){.brand img{height:48px}}
 .brand span{white-space:nowrap}
 .menu{display:flex;gap:4px;flex-wrap:wrap}
 .menu a{color:#dbe5f2;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
@@ -92,7 +93,6 @@ details p{margin:8px 0;max-width:80ch}
   <nav class="nav" aria-label="Navigation principale">
     <a class="brand" href="#accueil">
       <img src="logo_candeliance.png" alt="Logo Candéliance-EPA" onerror="this.remove()">
-      <span>Candéliance-EPA</span>
     </a>
     <div class="menu">
       <a href="#expertises">Expertises</a>
