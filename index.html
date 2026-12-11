@@ -18,15 +18,14 @@ h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
 .btn.o{background:var(--orange);color:#1a1000}.btn.g{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 header{position:sticky;top:0;z-index:10;background:rgba(11,22,38,.94);backdrop-filter:blur(8px);color:#fff}
 .nav{display:flex;align-items:center;gap:16px;max-width:1200px;margin:0 auto;padding:10px max(5vw,16px)}
-.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 19px Sora,sans-serif;margin-right:auto}
-.brand img{height:64px;width:auto;background:#fff;border-radius:10px;padding:6px 14px}
-@media(max-width:600px){.brand img{height:48px}}
-.brand span{white-space:nowrap}
+.brand{display:flex;align-items:center;text-decoration:none;margin-right:auto}
+.brand img{height:60px;width:auto;display:block}
+@media(max-width:600px){.brand img{height:44px}}
 .menu{display:flex;gap:4px;flex-wrap:wrap}
 .menu a{color:#dbe5f2;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
 .menu a:hover{background:rgba(255,255,255,.08);color:#fff}
@@ -92,7 +91,7 @@ details p{margin:8px 0;max-width:80ch}
 <header>
   <nav class="nav" aria-label="Navigation principale">
     <a class="brand" href="#accueil">
-      <img src="logo_candeliance.png" alt="Logo Candéliance-EPA" onerror="this.remove()">
+      <img src="logo_candeliance_blanc.png" alt="Logo Candéliance-EPA">
     </a>
     <div class="menu">
       <a href="#expertises">Expertises</a>
@@ -241,7 +240,7 @@ const E=[
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('exp').innerHTML=E.map(([i,t,d])=>`<article class="card"><svg viewBox="0 0 44 44" aria-hidden="true">${I[i]}</svg><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join('');
 const sp='https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/';
-const C={ecl:'Éclairage public et solaire',amg:'Aménagement urbain et sportif',sec:'Passages piétons',nrj:'Énergie et contrôle d\'accès',ter:'Éclairage tertiaire'};
+const C={ecl:'Éclairage public et solaire',amg:'Aménagement urbain et sportif',sec:'Passages piétons',nrj:'Énergie et contrôle d\'accès'};
 const P=[
 ['3D Concrete','amg','https://www.3dconcrete.fr','IQDD0_mMPS-5QKjeHCSpWEruAZnvE2WF40mWqPInTxzYnpY?e=Gb8YPD','3D_logo.png'],
 ['Azuly','ecl','https://www.azuly.fr','IQA8tngzm1jZTKd3IL-HTdlzAfnurbvIHdkLcu1BLLcKkEE?e=85jH4R','logo_azuly.png'],
@@ -249,7 +248,6 @@ const P=[
 ['EMS','sec','','IQDu5gsdz_DaTYZjDhE49l39AZm6Jrp3TPsLCfqaLQ_t7Ws?e=azc8nE','logo_ems.png'],
 ['Fitpark','amg','','IQBY6W2vzIgASKyyUjsN8u1LAU2q3GGmZxc3rNM8RFVSjKU?e=8w7BBU','logo_fitpark.png'],
 ['Guyon','amg','','IQAReRTKER0oTrLEol918ELiAdkXLfYgGplLxAshdb_8zuI?e=Yt5Yc4','logo_guyon.png'],
-['Integral','ter','','IQD398dWmBGBSpGn8TNxc9cWAQ2rOfOFymZEvGiYknp_BNA?e=7Un2X8','logo_integral.png'],
 ['IPBE','nrj','','IQAfqrtq1iFkT6Nm2I3fsZP9AZnXLGTXeZs6KWFPLm933OE?e=K5bjSm','logo_ipbe2.png'],
 ['Lux','ecl','https://luxlighting.ma/','IQCCoIRs1wnzRYiqqYnZFlp5AYr1wjOE51wZD7WdbmvWDxk?e=0u7Q5A','logo_lux2.png'],
 ['Marcont','ecl','','IQDaF4LFcT3GSIkub3-rHIEkARNPfzSzj3tphmThL_bj2oM?e=EVvq8h','logo_marcont.png'],
