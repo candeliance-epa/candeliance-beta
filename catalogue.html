@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogue produits 2026 à feuilleter | Candéliance-EPA</title>
+<meta name="description" content="Feuilletez le catalogue Candéliance : mâts, luminaires LED, éclairage solaire, contrôle d’accès, distribution d’énergie et mobilier urbain.">
+<link rel="canonical" href="https://www.candeliance-epa.fr/catalogue.html">
+<meta property="og:title" content="Catalogue produits 2026 à feuilleter | Candéliance-EPA">
+<meta property="og:description" content="Feuilletez le catalogue Candéliance : mâts, luminaires LED, éclairage solaire, contrôle d’accès, distribution d’énergie et mobilier urbain.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.candeliance-epa.fr/catalogue.html">
+<meta property="og:image" content="https://www.candeliance-epa.fr/images/parc-nuit.jpg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#fff}a:hover{color:#FFD27A}
+:focus-visible{outline:3px solid #F88711;outline-offset:3px}
+@keyframes tourneAvant{from{transform:rotateY(0deg)}to{transform:rotateY(-180deg)}}
+@keyframes tourneArriere{from{transform:rotateY(-180deg)}to{transform:rotateY(0deg)}}
+.b{min-height:44px;border:1.5px solid #5F7DA3;border-radius:8px;background:#0B2B52;color:#fff;font:600 16px Inter,sans-serif;padding:0 16px;cursor:pointer}.b:disabled{opacity:.4;cursor:default}
+#livre{position:relative;margin:0 auto;perspective:2600px}
+#livre img{display:block;background:#fff}
+.pg{position:absolute;top:0;width:50%;height:100%}
+.feuille{position:absolute;top:0;left:50%;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d}
+.feuille img{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 0 30px rgba(0,0,0,.35)}
+.feuille img+img{transform:rotateY(180deg)}
+.pli{position:absolute;top:0;bottom:0;left:calc(50% - 26px);width:52px;background:linear-gradient(90deg,rgba(7,26,51,0),rgba(7,26,51,.13) 50%,rgba(7,26,51,0));pointer-events:none}
+</style>
+</head>
+<body>
+<div style="min-height:100vh;box-sizing:border-box;display:flex;flex-direction:column;background:#071A33;color:#fff;font-family:Inter,sans-serif;font-size:16px;line-height:1.5">
+<header style="background:#EEF3F8;padding:12px clamp(16px,4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap">
+<a href="index.html" style="display:block"><img src="images/logo-candeliance.png" alt="Candeliance, retour à l’accueil" style="width:180px;height:auto;display:block"></a>
+<a href="index.html" style="color:#073364;font-weight:600;padding:10px 0">Retour au site</a>
+</header>
+<div style="padding:14px clamp(16px,4vw,56px);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+<h1 style="margin:0;font:700 22px/1.25 Montserrat,sans-serif">Catalogue 2026</h1>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;min-width:0">
+<label style="display:flex;align-items:center;gap:10px;min-width:0;font-weight:600">Rubrique<select id="rubrique" class="b" style="min-width:0;width:min(340px,58vw);padding:0 10px"><option value="1">Couverture (1)</option><option value="3">Sommaire (3)</option><option value="5">Mâts acier et mâts de stade, Marcont (5)</option><option value="10">Mâts aluminium, Rosa (10)</option><option value="12">Mâts béton, Azuly (12)</option><option value="14">Luminaires LED et projecteurs de stade, Lux (14)</option><option value="20">Luminaires et bornes LED, Rosa (20)</option><option value="21">Éclairage solaire, DW Windsor (21)</option><option value="25">Contrôle d’accès, IPBE (25)</option><option value="29">Distribution d’énergie et équipement urbain, IPBE (29)</option><option value="34">Contrôle d’accès, Semco (34)</option><option value="41">Signalisation LED, EMS Services (41)</option><option value="45">Mobilier urbain, Guyon (45)</option><option value="51">Mobilier béton, Myway (51)</option><option value="54">Mobilier béton imprimé 3D, 3D Concrete (54)</option><option value="55">Murets techniques, Techni’box (55)</option><option value="56">Équipements sportifs, Fitpark (56)</option><option value="58">Réalisations et contact (58)</option></select></label>
+<button type="button" id="zoom" class="b" aria-pressed="false">Agrandir</button>
+<a href="catalogue/Catalogue_Candeliance_2026.pdf" download class="b" style="display:inline-flex;align-items:center;box-sizing:border-box;text-decoration:none">PDF</a>
+</div>
+</div>
+<div id="zone" style="flex:1;overflow:auto;padding:6px clamp(8px,2vw,28px) 14px"><div id="livre"></div></div>
+<div style="padding:10px 16px 16px;display:flex;gap:12px;align-items:center;justify-content:center;position:sticky;bottom:0;background:#071A33">
+<button type="button" id="prec" class="b">Précédente</button>
+<div id="num" aria-live="polite" style="min-width:118px;text-align:center;font-weight:600"></div>
+<button type="button" id="suiv" class="b" style="background:#F88711;border-color:#F88711;color:#071A33">Suivante</button>
+</div>
+</div>
+<script>
+(function () {
+  var N = 60, $ = function (id) { return document.getElementById(id); };
+  var livre = $('livre'), rub = $('rubrique'), page = 1, zoom = false, tourne = false, x0 = null;
+  var debuts = Array.prototype.map.call(rub.options, function (o) { return +o.value; });
+  function url(p) { return p >= 1 && p <= N ? 'catalogue/p-' + (p < 10 ? '0' : '') + p + '.jpg' : null; }
+  function large() { return window.innerWidth >= 760; }
+  function base(p) { return p - p % 2; }
+  function img(p, css) { return url(p) ? '<img src="' + url(p) + '" alt="Page ' + p + ' du catalogue Candeliance" ' + css + '>' : ''; }
+  function double(g, d) { return img(g, 'class="pg" style="left:0"') + img(d, 'class="pg" style="right:0"') + (url(g) && url(d) ? '<div class="pli"></div>' : ''); }
+  function charger(p) { [-2, -1, 1, 2, 3].forEach(function (d) { if (url(p + d)) { new Image().src = url(p + d); } }); }
+  function afficher() {
+    var L = large(), b = base(page), prem = L ? Math.max(1, b) : page, der = L ? Math.min(N, b + 1) : page;
+    livre.style.aspectRatio = L ? '420 / 297' : '210 / 297';
+    livre.style.width = zoom ? (L ? '190%' : '220%') : L ? 'min(100%, calc((100vh - 226px) * 1.414))' : '100%';
+    livre.innerHTML = L ? double(b, b + 1) : img(page, 'style="width:100%;height:100%"');
+    $('num').textContent = prem === der ? 'Page ' + prem + ' sur ' + N : 'Pages ' + prem + '-' + der + ' sur ' + N;
+    $('prec').disabled = page <= 1;
+    $('suiv').disabled = der >= N;
+    rub.value = debuts.filter(function (d) { return d <= der; }).pop();
+    charger(page);
+  }
+  function aller(cible) {
+    if (tourne) return;
+    var p = Math.max(1, Math.min(N, cible)), de = base(page), a = base(p);
+    var calme = !livre.animate || matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!large() || de === a || calme) { page = p; afficher(); return; }
+    var avant = a > de, bas = avant ? de : a, haut = avant ? a : de, f = document.createElement('div');
+    livre.innerHTML = double(bas, haut + 1);
+    f.className = 'feuille';
+    f.innerHTML = '<img src="' + url(bas + 1) + '" alt=""><img src="' + url(haut) + '" alt="">';
+    livre.appendChild(f);
+    tourne = true;
+    var pos = ['rotateY(0deg)', 'rotateY(-180deg)'];
+    if (!avant) pos.reverse();
+    f.animate({ transform: pos }, { duration: 650, easing: 'cubic-bezier(.45,.05,.3,1)', fill: 'both' });
+    setTimeout(function () { tourne = false; page = Math.max(1, a); afficher(); }, 650);
+  }
+  function pas(d) { aller(large() ? (d > 0 ? base(page) + 2 : base(page) - 1) : page + d); }
+  $('prec').addEventListener('click', function () { pas(-1); });
+  $('suiv').addEventListener('click', function () { pas(1); });
+  rub.addEventListener('change', function () { aller(+rub.value); });
+  $('zoom').addEventListener('click', function () { zoom = !zoom; this.textContent = zoom ? 'Réduire' : 'Agrandir'; this.setAttribute('aria-pressed', zoom); afficher(); });
+  document.addEventListener('keydown', function (e) { if (e.target === rub) return; if (e.key === 'ArrowRight') pas(1); if (e.key === 'ArrowLeft') pas(-1); });
+  $('zone').addEventListener('touchstart', function (e) { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  $('zone').addEventListener('touchend', function (e) { if (zoom || x0 === null) return; var d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 50) pas(d < 0 ? 1 : -1); });
+  var etaitLarge = large();
+  window.addEventListener('resize', function () { if (large() !== etaitLarge && !tourne) { etaitLarge = large(); afficher(); } });
+  var q = parseInt(new URLSearchParams(location.search).get('page'), 10);
+  if (q >= 1 && q <= N) page = q;
+  afficher();
+})();
+</script>
+</body>
+</html>

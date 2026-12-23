@@ -3,280 +3,273 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Candéliance-EPA</title>
-<meta name="description" content="Candéliance-EPA : éclairage public et sportif, éclairage solaire, aménagement urbain et sécurisation des passages piétons pour les collectivités des Hauts-de-France depuis 1989.">
+<title>Éclairage public et aménagement urbain Hauts-de-France | Candéliance-EPA</title>
+<meta name="description" content="Candéliance-EPA accompagne les collectivités des Hauts-de-France depuis 1989 : éclairage public et sportif, mise en valeur architecturale, aménagement urbain.">
+<link rel="canonical" href="https://www.candeliance-epa.fr/">
+<meta property="og:title" content="Éclairage public et aménagement urbain Hauts-de-France | Candéliance-EPA">
+<meta property="og:description" content="Candéliance-EPA accompagne les collectivités des Hauts-de-France depuis 1989 : éclairage public et sportif, mise en valeur architecturale, aménagement urbain.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.candeliance-epa.fr/">
+<meta property="og:image" content="https://www.candeliance-epa.fr/images/parc-nuit.jpg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1626);--soft:light-dark(#f1f5f3,#10203a);--ink:light-dark(#0d1b2e,#e8eef6);--mute:light-dark(#4a5a6e,#a9b6c8);--navy:#0f2747;--green:#3f9b4a;--orange:#f28c1b;--line:light-dark(#dce3ea,#22344f)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
-.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
-.lead{color:var(--mute);max-width:62ch;margin:0 0 32px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.btn.o{background:var(--orange);color:#1a1000}.btn.g{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-html{scroll-behavior:smooth;scroll-padding-top:86px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-
-header{position:sticky;top:0;z-index:10;background:rgba(11,22,38,.94);backdrop-filter:blur(8px);color:#fff}
-.nav{display:flex;align-items:center;gap:16px;max-width:1200px;margin:0 auto;padding:10px max(5vw,16px)}
-.brand{display:flex;align-items:center;text-decoration:none;margin-right:auto}
-.brand img{height:60px;width:auto;display:block}
-@media(max-width:600px){.brand img{height:44px}}
-.menu{display:flex;gap:4px;flex-wrap:wrap}
-.menu a{color:#dbe5f2;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
-.menu a:hover{background:rgba(255,255,255,.08);color:#fff}
-@media(max-width:860px){.menu{display:none}}
-
-.hero{background:radial-gradient(ellipse at 70% 20%,#1d3d6b 0%,#0f2747 45%,#081527 100%);color:#fff;padding:clamp(36px,5vw,72px) max(5vw,16px) 0;overflow:hidden}
-.hgrid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:end}
-.hero h1{font-size:clamp(34px,5vw,54px);margin:0 0 18px}
-.hero p{color:#c9d6e6;font-size:17px;max-width:52ch;margin:0 0 28px}
-.htext{padding-bottom:clamp(36px,5vw,72px)}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.15)}
-.facts b{display:block;font:700 24px Sora,sans-serif;color:#fff}.facts span{color:#9fb2c9;font-size:14px}
-.scene{width:100%;height:auto;display:block}
-@keyframes glow{50%{opacity:.75}}.halo{animation:glow 5s ease-in-out infinite}
-@media(max-width:820px){.hgrid{grid-template-columns:1fr}.htext{padding-bottom:0}}
-
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
-.card svg{width:44px;height:44px;margin-bottom:14px}
-.card h3{font-size:19px;margin-bottom:6px}.card p{margin:0;color:var(--mute);font-size:15px}
-
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.tab{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
-.tab[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
-.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
-.p{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
-.logo{height:70px;display:grid;place-items:center;background:#fff;border-radius:10px;padding:8px}
-.logo img{max-width:100%;max-height:54px}.logo strong{color:#0f2747;font:700 18px Sora,sans-serif}
-.p small{color:var(--mute);font-size:13px}
-.p a{color:var(--green);font-weight:600;text-decoration:none;font-size:15px}.p a:hover{text-decoration:underline}
-.p .soon{color:var(--mute);font-size:15px}
-
-.about{background:var(--navy);color:#fff}
-.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
-.about p{color:#c9d6e6}
-.about ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.about li{padding-left:28px;position:relative}.about li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(63,155,74,.25)}
-
-.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px}
-.coord{display:grid;gap:18px;align-content:start}
-.coord div{border-left:3px solid var(--orange);padding-left:14px}
-.coord b{display:block;font-size:14px;color:var(--mute);font-weight:600}
-.coord a,.coord span{color:var(--ink);font-size:18px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
-form{display:grid;gap:14px;background:var(--soft);padding:24px;border-radius:18px}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-label{display:grid;gap:6px;font-weight:600;font-size:15px}
-input,textarea,select{font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
-textarea{min-height:130px;resize:vertical}
-#msg{margin:0;font-size:15px;color:var(--green);font-weight:600}
-@media(max-width:760px){.cgrid,.row{grid-template-columns:1fr}}
-
-footer{background:#081527;color:#9fb2c9;font-size:14px;padding:28px max(5vw,16px)}
-footer .wrap{display:flex;gap:16px 32px;flex-wrap:wrap;justify-content:space-between}
-footer a{color:#dbe5f2}
-details{margin-top:18px;max-width:1200px;margin-inline:auto}
-summary{cursor:pointer;color:#dbe5f2;font-weight:600;min-height:44px;display:flex;align-items:center}
-details p{margin:8px 0;max-width:80ch}
+body{margin:0}
+a{color:#46700A}a:hover{color:#073364}
+.burger{display:none}
+.fade,.fade *{transition:fill .7s,opacity .7s,background-color .7s,color .7s}
+:focus-visible{outline:3px solid #F88711;outline-offset:3px}
+@media (max-width:900px){.nav{display:none}.burger{display:inline-flex}}
+@media (prefers-reduced-motion:reduce){.fade,.fade *{transition:none}}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:12px}
+[hidden]{display:none!important}
+#accueil{--sky:#071A33;--ink:#FFFFFF;--lit:1;--orb:#DCE6F5;--far:#0B2547;--near:#12345F;--win:#071A33;--grass:#2F6B1C;--pole:#8FA6C2;--road:#152A49;--kerb:#294568;--zebra:#E9EEF5;--tree:#2F6218;}
+#accueil.jour{--sky:#BFDDF2;--ink:#071A33;--lit:0;--orb:#FFC54D;--far:#9FC3DE;--near:#E9DCC6;--win:#5C7690;--grass:#6FA414;--pole:#51657F;--road:#66768A;--kerb:#C9CFD6;--zebra:#FFFFFF;--tree:#5B920E;}
+.jn{background:transparent;color:#fff}.jn[aria-pressed=true]{background:#F88711;color:#071A33}
+.filtre{min-height:44px;border:1.5px solid #5F7DA3;border-radius:8px;background:transparent;color:#fff;font:600 16px Inter,sans-serif;padding:0 18px;cursor:pointer}
+.filtre[aria-pressed=true]{background:#F88711;border-color:#F88711;color:#071A33}
+summary{cursor:pointer;color:#fff;font-weight:600;padding:12px 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<div style="font-family:Inter,sans-serif;color:#0B2240;background:#EEF3F8;font-size:17px;line-height:1.6">
 
-<header>
-  <nav class="nav" aria-label="Navigation principale">
-    <a class="brand" href="#accueil">
-      <img src="logo_candeliance_blanc.png" alt="Logo Candéliance-EPA">
-    </a>
-    <div class="menu">
-      <a href="#expertises">Expertises</a>
-      <a href="#partenaires">Partenaires</a>
-      <a href="#societe">L'entreprise</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <a class="btn o" href="#contact">Demander un devis</a>
-  </nav>
+<header style="background:#EEF3F8;padding:14px clamp(20px,5vw,72px);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap">
+<a href="#accueil" style="display:block"><img src="images/logo-candeliance.png" alt="Candeliance, éclairage public et aménagement urbain" style="width:210px;height:auto;display:block"></a>
+<nav class="nav" aria-label="Navigation principale" style="gap:30px;font-weight:600;font-size:16px">
+<a href="#lieux" style="color:#073364;text-decoration:none;padding:12px 14px">Nos domaines</a>
+<a href="#methode" style="color:#073364;text-decoration:none;padding:12px 14px">Accompagnement</a>
+<a href="#realisations" style="color:#073364;text-decoration:none;padding:12px 14px">Réalisations</a>
+<a href="#catalogue" style="color:#073364;text-decoration:none;padding:12px 14px">Catalogue</a>
+<a href="#contact" style="color:#071A33;background:#F88711;text-decoration:none;padding:12px 22px;border-radius:8px;margin-left:10px">Demander un devis</a>
+</nav>
+<button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="menu-mobile" style="min-height:44px;align-items:center;background:none;border:1.5px solid #073364;border-radius:8px;color:#073364;font:600 16px Inter,sans-serif;padding:0 18px;cursor:pointer">Menu</button>
+<nav id="menu-mobile" hidden aria-label="Menu mobile" style="flex-basis:100%;display:flex;flex-direction:column;font-weight:600">
+<a href="#lieux" style="color:#073364;text-decoration:none;padding:12px 0">Nos domaines</a>
+<a href="#methode" style="color:#073364;text-decoration:none;padding:12px 0">Accompagnement</a>
+<a href="#realisations" style="color:#073364;text-decoration:none;padding:12px 0">Réalisations</a>
+<a href="#catalogue" style="color:#073364;text-decoration:none;padding:12px 0">Catalogue</a>
+<a href="#contact" style="color:#073364;text-decoration:underline;padding:12px 0">Demander un devis</a>
+</nav>
+
 </header>
 
-<section class="hero" id="accueil">
-  <div class="hgrid">
-    <div class="htext">
-      <h1>Valoriser, éclairer et aménager les espaces publics</h1>
-      <p>Depuis 1989, nous accompagnons les collectivités et les professionnels de la ville des Hauts-de-France : éclairage public et sportif, mise en valeur architecturale et aménagement urbain.</p>
-      <div class="ctas">
-        <a class="btn o" href="#contact">Parler de votre projet</a>
-        <a class="btn g" href="#partenaires">Voir les catalogues</a>
-      </div>
-      <div class="facts">
-        <div><b>1989</b><span>Une expertise de plus de 35 ans</span></div>
-        <div><b>7</b><span>domaines d'expertise</span></div>
-        <div><b>Hauts-de-France</b><span>Un interlocuteur local</span></div>
-      </div>
-    </div>
-    <svg class="scene" viewBox="0 0 640 440" role="img" aria-label="Rue éclairée la nuit, avec lampadaires, arbres et banc">
-      <defs>
-        <radialGradient id="h" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#ffd38a" stop-opacity=".85"/><stop offset=".6" stop-color="#f28c1b" stop-opacity=".18"/><stop offset="1" stop-color="#f28c1b" stop-opacity="0"/></radialGradient>
-        <linearGradient id="sol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3354"/><stop offset="1" stop-color="#0a1729"/></linearGradient>
-        <g id="lamp"><rect x="-3" y="0" width="6" height="190" rx="2" fill="#2c4466"/><rect x="-3" y="0" width="2" height="190" fill="#4b6890"/><path d="M0 0 q0 -18 26 -18 h10" stroke="#2c4466" stroke-width="5" fill="none"/><rect x="28" y="-24" width="30" height="9" rx="4" fill="#3a5578"/><rect x="31" y="-16" width="24" height="3" rx="1.5" fill="#fff4d6"/></g>
-        <g id="tree"><rect x="-4" y="40" width="8" height="70" fill="#1e3a2a"/><circle r="44" fill="#1f5a33"/><circle cx="-16" cy="-12" r="26" fill="#2b7a42"/><circle cx="18" cy="10" r="20" fill="#174a2a"/></g>
-      </defs>
-      <g fill="#14294a"><rect x="20" y="120" width="90" height="230"/><rect x="118" y="160" width="70" height="190"/><rect x="470" y="100" width="110" height="250"/><rect x="590" y="170" width="60" height="180"/></g>
-      <g fill="#ffcf7a" opacity=".55"><rect x="38" y="145" width="12" height="16"/><rect x="72" y="185" width="12" height="16"/><rect x="38" y="225" width="12" height="16"/><rect x="136" y="190" width="10" height="14"/><rect x="492" y="130" width="12" height="16"/><rect x="530" y="170" width="12" height="16"/><rect x="492" y="250" width="12" height="16"/><rect x="606" y="200" width="10" height="14"/></g>
-      <path d="M0 350 H640 V440 H0Z" fill="url(#sol)"/>
-      <path d="M0 362 H640" stroke="#30507a" stroke-width="2"/>
-      <g fill="#e9eef5" opacity=".85"><rect x="250" y="392" width="20" height="40" rx="2"/><rect x="282" y="392" width="20" height="40" rx="2"/><rect x="314" y="392" width="20" height="40" rx="2"/><rect x="346" y="392" width="20" height="40" rx="2"/><rect x="378" y="392" width="20" height="40" rx="2"/></g>
-      <path class="halo" d="M243 176 L170 360 H330 Z" fill="url(#h)"/>
-      <path class="halo" d="M463 176 L390 360 H550 Z" fill="url(#h)" style="animation-delay:-2.5s"/>
-      <use href="#tree" x="150" y="250"/><use href="#tree" x="590" y="250"/>
-      <use href="#lamp" x="212" y="166"/><use href="#lamp" x="432" y="166"/>
-      <g><rect x="300" y="318" width="76" height="8" rx="3" fill="#7a5233"/><rect x="300" y="300" width="76" height="7" rx="3" fill="#8b6040"/><rect x="306" y="326" width="5" height="22" fill="#3f9b4a"/><rect x="365" y="326" width="5" height="22" fill="#3f9b4a"/></g>
-      <ellipse cx="338" cy="352" rx="50" ry="5" fill="#000" opacity=".25"/>
-      <circle cx="560" cy="56" r="20" fill="#e7eefc" opacity=".9"/><circle cx="568" cy="50" r="18" fill="#163055"/>
-    </svg>
-  </div>
+<section id="accueil" class="fade" style="background-color:var(--sky);color:var(--ink);position:relative">
+<div style="padding:clamp(44px,6vw,84px) clamp(20px,5vw,72px) 0;display:flex;flex-wrap:wrap;gap:28px 60px;align-items:flex-end;justify-content:space-between">
+<h1 style="margin:0;flex:1 1 560px;max-width:800px;font:800 clamp(34px,4.9vw,66px)/1.08 Montserrat,sans-serif;letter-spacing:-.02em;text-wrap:balance">Valoriser, éclairer et aménager les espaces publics</h1>
+<div style="flex:1 1 320px;max-width:430px">
+<p style="margin:0 0 22px;font-size:19px;line-height:1.55">Depuis 1989, nous accompagnons les collectivités et les professionnels de la ville des <span style="white-space:nowrap">Hauts-de-France</span> : éclairage public et sportif, mise en valeur architecturale et aménagement urbain.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="#contact" style="background:#F88711;color:#071A33;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:8px">Parler de votre projet</a>
+<a href="tel:+33320191100" style="color:var(--ink);border:1.5px solid var(--ink);text-decoration:none;font-weight:700;padding:12.5px 22px;border-radius:8px">03 20 19 11 00</a>
+</div>
+</div>
+</div>
+<div style="padding:34px clamp(20px,5vw,72px) 0;position:relative">
+<div role="group" aria-label="Voir la rue de jour ou de nuit" style="display:inline-flex;background:#071A33;border:1.5px solid #5F7DA3;border-radius:10px;padding:4px;gap:4px">
+<button type="button" id="b-jour" class="jn" aria-pressed="false" style="min-height:44px;border:0;border-radius:7px;padding:0 22px;font:700 16px Inter,sans-serif;cursor:pointer">Jour</button>
+<button type="button" id="b-nuit" class="jn" aria-pressed="true" style="min-height:44px;border:0;border-radius:7px;padding:0 22px;font:700 16px Inter,sans-serif;cursor:pointer">Nuit</button>
+</div>
+</div>
+<svg viewBox="0 0 1440 470" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Rue avec église, lampadaires, passage piéton, banc et stade" style="display:block;width:100%;height:clamp(330px,32.6vw,540px);margin-top:-20px">
+<defs>
+<linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD27A" stop-opacity=".7"/><stop offset="1" stop-color="#F88711" stop-opacity="0"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF4FF" stop-opacity=".6"/><stop offset="1" stop-color="#EAF4FF" stop-opacity="0"/></linearGradient>
+<linearGradient id="up" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFC05E"/><stop offset=".6" stop-color="#C57A35"/><stop offset="1" stop-color="#C57A35" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#F88711" stop-opacity=".6"/><stop offset="1" stop-color="#F88711" stop-opacity="0"/></radialGradient>
+</defs>
+<g style="opacity:var(--lit)" fill="#fff"><circle cx="90" cy="60" r="2"/><circle cx="260" cy="110" r="1.5"/><circle cx="420" cy="40" r="2"/><circle cx="610" cy="96" r="1.6"/><circle cx="760" cy="36" r="2.2"/><circle cx="930" cy="84" r="1.5"/><circle cx="1090" cy="44" r="2"/><circle cx="1290" cy="98" r="1.7"/><circle cx="1390" cy="40" r="2"/></g>
+<circle cx="850" cy="96" r="38" style="fill:var(--orb)"/>
+<g style="fill:var(--far)"><path d="M0 350V240h90v-40h110v60h80v90zM960 350V250h100v-36h90v136zM500 350V270h110v-30h80v110z"/></g>
+<g style="fill:var(--near)"><path d="M300 380V230h50l0-60 32-90 32 90v60h110l30 40v110z"/><rect x="700" y="262" width="150" height="118"/><path d="M690 262l85-46 85 46z"/><rect x="60" y="280" width="170" height="100"/><path d="M48 280l97-50 97 50z"/></g>
+<g style="opacity:var(--lit)"><path d="M300 380V230h50l0-60 32-90 32 90v60h110l30 40v110z" fill="url(#up)"/><g fill="#FFD27A"><rect x="726" y="290" width="20" height="28"/><rect x="804" y="290" width="20" height="28"/><rect x="92" y="306" width="20" height="28"/><rect x="176" y="306" width="20" height="28"/></g></g>
+<g style="fill:var(--win)"><path d="M372 200a10 10 0 0 1 20 0v30h-20zM440 290a11 11 0 0 1 22 0v50h-22zM490 290a11 11 0 0 1 22 0v50h-22zM368 340a14 14 0 0 1 28 0v40h-28z"/></g>
+<path d="M1010 380c60-34 330-34 400 0z" style="fill:var(--grass)"/>
+<g style="stroke:var(--pole)" stroke-width="7" stroke-linecap="round"><path d="M1040 380V110M1380 380V110"/></g>
+<g style="fill:var(--pole)"><rect x="1008" y="92" width="64" height="26" rx="4"/><rect x="1348" y="92" width="64" height="26" rx="4"/></g>
+<g style="opacity:var(--lit)"><path d="M1012 118h56l200 262h-240z" fill="url(#beam)"/><path d="M1352 118h56l-20 262h-240z" fill="url(#beam)"/><g fill="#fff"><circle cx="1022" cy="105" r="7"/><circle cx="1040" cy="105" r="7"/><circle cx="1058" cy="105" r="7"/><circle cx="1362" cy="105" r="7"/><circle cx="1380" cy="105" r="7"/><circle cx="1398" cy="105" r="7"/></g></g>
+<rect y="378" width="1440" height="92" style="fill:var(--road)"/>
+<rect y="378" width="1440" height="14" style="fill:var(--kerb)"/>
+<g style="fill:var(--zebra)"><path d="M590 398h30l-14 72h-36zM646 398h30l-8 72h-36zM702 398h30v72h-36zM758 398h30l10 72h-36z"/></g>
+<g style="opacity:var(--lit)"><ellipse cx="690" cy="432" rx="190" ry="40" fill="url(#glow)"/></g>
+<g><rect x="552" y="318" width="14" height="66" rx="4" fill="#8FA6C2"/><rect x="552" y="318" width="14" height="24" rx="4" fill="#F88711"/><rect x="818" y="318" width="14" height="66" rx="4" fill="#8FA6C2"/><rect x="818" y="318" width="14" height="24" rx="4" fill="#F88711"/></g>
+<g fill="none" stroke="#6FA414" stroke-width="9" stroke-linecap="round"><path d="M262 384V190q0-40 40-40h26M910 384V190q0-40-40-40h-26"/></g>
+<g fill="#F88711"><path d="M310 143h58l-10 18h-38zM804 143h58l-10 18h-38z"/></g>
+<g style="opacity:var(--lit)"><path d="M320 161h38l100 223H220z" fill="url(#cone)"/><path d="M814 161h38l100 223H714z" fill="url(#cone)"/><ellipse cx="339" cy="386" rx="140" ry="20" fill="url(#glow)"/><ellipse cx="833" cy="386" rx="140" ry="20" fill="url(#glow)"/></g>
+<rect x="183" y="320" width="8" height="64" fill="#5A4636"/><circle cx="187" cy="290" r="46" style="fill:var(--tree)"/>
+<g fill="#A9662F"><rect x="376" y="340" width="104" height="9" rx="2"/><rect x="376" y="354" width="104" height="9" rx="2"/><rect x="370" y="366" width="116" height="8" rx="2"/></g><path d="M384 374v12M472 374v12" stroke="#2C3E57" stroke-width="6"/>
+</svg>
 </section>
 
-<section class="band" id="expertises" style="background:var(--soft)">
-  <div class="wrap">
-    <h2>Nos expertises</h2>
-    <p class="lead">Du lampadaire au mobilier urbain, nous sélectionnons avec vous les solutions adaptées à chaque espace public, puis nous vous mettons en relation avec le bon fabricant.</p>
-    <div class="cards" id="exp"></div>
-  </div>
+<section id="lieux" style="padding:clamp(56px,7vw,104px) clamp(20px,5vw,72px)">
+<h2 style="margin:0 0 12px;font:800 clamp(30px,3.6vw,48px)/1.12 Montserrat,sans-serif;letter-spacing:-.015em">Nos domaines d’intervention</h2>
+<p style="margin:0 0 40px;max-width:620px;font-size:18px">Des solutions adaptées à chaque espace public.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:24px">
+<a href="eclairage-urbain.html" style="display:flex;flex-direction:column;background:#0B2B52;color:#fff;text-decoration:none;border-radius:12px;overflow:hidden">
+<svg viewBox="0 0 400 200" aria-hidden="true" style="display:block;width:100%;background:#071A33"><rect y="172" width="400" height="28" fill="#1A2E4F"/><path d="M0 172v-70h60v30h60v40zM270 172v-90h60v40h70v50z" fill="#0F2F58"/><path d="M130 172V74q0-26 26-26h18" fill="none" stroke="#7AB317" stroke-width="7" stroke-linecap="round"/><path d="M162 43h42l-8 13h-26z" fill="#F88711"/><path d="M170 56h26l66 116H104z" fill="url(#cone)"/></svg>
+<div style="padding:22px 24px 26px"><h3 style="margin:0 0 6px;font:700 20px/1.25 Montserrat,sans-serif">Une rue, une place</h3><p style="margin:0;color:#D3DFEE">Lanternes LED, mâts, rénovation et pilotage de l’éclairage.</p></div></a>
+<a href="eclairage-sportif.html" style="display:flex;flex-direction:column;background:#0B2B52;color:#fff;text-decoration:none;border-radius:12px;overflow:hidden">
+<svg viewBox="0 0 400 200" aria-hidden="true" style="display:block;width:100%;background:#071A33"><path d="M60 200l70-62h140l70 62z" fill="#3F7A1C"/><path d="M200 138v62M130 138h140M92 172h216" stroke="#fff" stroke-width="2.5" opacity=".8"/><path d="M70 190V40M330 190V40" stroke="#8FA6C2" stroke-width="6"/><path d="M48 28h44v18H48zM308 28h44v18h-44z" fill="#EAF4FF"/><path d="M50 46h40l170 140H110zM310 46h40l-60 140H140z" fill="url(#beam)"/></svg>
+<div style="padding:22px 24px 26px"><h3 style="margin:0 0 6px;font:700 20px/1.25 Montserrat,sans-serif">Un stade</h3><p style="margin:0;color:#D3DFEE">Mâts et projecteurs, étude selon le niveau de jeu.</p></div></a>
+<a href="passages-pietons.html" style="display:flex;flex-direction:column;background:#0B2B52;color:#fff;text-decoration:none;border-radius:12px;overflow:hidden">
+<svg viewBox="0 0 400 200" aria-hidden="true" style="display:block;width:100%;background:#071A33"><path d="M0 110h400v90H0z" fill="#1A2E4F"/><g fill="#fff"><path d="M112 118h26l-14 74H86zM164 118h26l-5 74h-38zM216 118h26l9 74h-38zM268 118h26l20 74h-38z"/></g><ellipse cx="200" cy="156" rx="170" ry="48" fill="url(#glow)"/><g><rect x="70" y="58" width="16" height="70" rx="4" fill="#8FA6C2"/><rect x="70" y="58" width="16" height="26" rx="4" fill="#F88711"/><rect x="314" y="58" width="16" height="70" rx="4" fill="#8FA6C2"/><rect x="314" y="58" width="16" height="26" rx="4" fill="#F88711"/></g></svg>
+<div style="padding:22px 24px 26px"><h3 style="margin:0 0 6px;font:700 20px/1.25 Montserrat,sans-serif">Un passage piéton</h3><p style="margin:0;color:#D3DFEE">Bornes lumineuses, plots LED et signalisation dynamique.</p></div></a>
+<a href="patrimoine.html" style="display:flex;flex-direction:column;background:#0B2B52;color:#fff;text-decoration:none;border-radius:12px;overflow:hidden">
+<svg viewBox="0 0 400 200" aria-hidden="true" style="display:block;width:100%;background:#071A33"><path d="M90 178V92h80V60l30-34 30 34v32h80v86z" fill="#14365F"/><path d="M90 178V92h80V60l30-34 30 34v32h80v86z" fill="url(#up)"/><g fill="#071A33"><path d="M110 118h16v28h-16zM142 118h16v28h-16zM242 118h16v28h-16zM274 118h16v28h-16zM188 178v-36a12 12 0 0 1 24 0v36z"/><circle cx="200" cy="74" r="11"/></g><rect y="178" width="400" height="22" fill="#1A2E4F"/></svg>
+<div style="padding:22px 24px 26px"><h3 style="margin:0 0 6px;font:700 20px/1.25 Montserrat,sans-serif">Un bâtiment, un monument</h3><p style="margin:0;color:#D3DFEE">Mise en valeur architecturale des mairies, églises et façades.</p></div></a>
+<a href="parcs-et-mobilier.html" style="display:flex;flex-direction:column;background:#0B2B52;color:#fff;text-decoration:none;border-radius:12px;overflow:hidden">
+<svg viewBox="0 0 400 200" aria-hidden="true" style="display:block;width:100%;background:#071A33"><rect y="170" width="400" height="30" fill="#2F5B1A"/><path d="M76 170v-46M330 170v-40" stroke="#7A5A40" stroke-width="8"/><circle cx="76" cy="92" r="44" fill="#4F8A14"/><circle cx="330" cy="100" r="38" fill="#629B0C"/><g fill="#C57A35"><rect x="146" y="112" width="122" height="10" rx="2"/><rect x="146" y="128" width="122" height="10" rx="2"/><rect x="138" y="144" width="138" height="9" rx="2"/></g><path d="M156 153v18M258 153v18" stroke="#8FA6C2" stroke-width="7"/></svg>
+<div style="padding:22px 24px 26px"><h3 style="margin:0 0 6px;font:700 20px/1.25 Montserrat,sans-serif">Un parc, une aire de jeux</h3><p style="margin:0;color:#D3DFEE">Bancs, corbeilles, arceaux vélos, jeux et fitness.</p></div></a>
+<a href="eclairage-solaire.html" style="display:flex;flex-direction:column;background:#0B2B52;color:#fff;text-decoration:none;border-radius:12px;overflow:hidden">
+<svg viewBox="0 0 400 200" aria-hidden="true" style="display:block;width:100%;background:#071A33"><path d="M0 200v-34q110-34 210-12t190-8v54z" fill="#17345A"/><path d="M200 170V56" stroke="#7AB317" stroke-width="7"/><path d="M156 56l74-24 14 14-74 26z" fill="#2E6DB0" stroke="#9CC4EC" stroke-width="2.5"/><path d="M200 82h42l-6 11h-30z" fill="#F88711"/><path d="M208 93h28l54 84H160z" fill="url(#cone)"/></svg>
+<div style="padding:22px 24px 26px"><h3 style="margin:0 0 6px;font:700 20px/1.25 Montserrat,sans-serif">Un site sans réseau</h3><p style="margin:0;color:#D3DFEE">Éclairage solaire autonome, sans tranchée ni raccordement.</p></div></a>
+<a href="distribution-energie.html" style="display:flex;flex-direction:column;background:#0B2B52;color:#fff;text-decoration:none;border-radius:12px;overflow:hidden">
+<svg viewBox="0 0 400 200" aria-hidden="true" style="display:block;width:100%;background:#071A33"><rect y="172" width="400" height="28" fill="#1A2E4F"/><ellipse cx="150" cy="174" rx="120" ry="14" fill="url(#glow)"/><rect x="108" y="40" width="84" height="134" rx="8" fill="#629B0C"/><rect x="100" y="32" width="100" height="16" rx="5" fill="#7AB317"/><rect x="120" y="60" width="60" height="70" rx="5" fill="#071A33"/><g fill="#2E6DB0" stroke="#9CC4EC" stroke-width="2.5"><circle cx="137" cy="79" r="10"/><circle cx="163" cy="79" r="10"/></g><circle cx="150" cy="110" r="12" fill="#F88711"/><path d="M152 139l-11 15h8l-3 13 12-16h-8z" fill="#FFD27A"/><path d="M150 122c0 62 60 44 112 42" fill="none" stroke="#F88711" stroke-width="5" stroke-linecap="round"/><path d="M262 104h104v68H262z" fill="#14365F"/><path d="M250 104l14-34h100l14 34z" fill="#EAF4FF"/><path d="M282 104l8-34h20l-2 34zM334 104l-4-34h20l8 34z" fill="#F88711"/><rect x="274" y="116" width="80" height="26" rx="3" fill="#FFD27A"/><rect x="258" y="142" width="112" height="9" fill="#8FA6C2"/></svg>
+<div style="padding:22px 24px 26px"><h3 style="margin:0 0 6px;font:700 20px/1.25 Montserrat,sans-serif">Distribution d’énergie</h3><p style="margin:0;color:#D3DFEE">Bornes pour marchés, places et événements, contrôle d’accès.</p></div></a>
+<a href="smart-city.html" style="display:flex;flex-direction:column;background:#0B2B52;color:#fff;text-decoration:none;border-radius:12px;overflow:hidden">
+<svg viewBox="0 0 400 200" aria-hidden="true" style="display:block;width:100%;background:#071A33"><rect y="172" width="400" height="28" fill="#1A2E4F"/><path d="M20 172v-60h50v60zM76 172V84h44v88zM282 172V76h46v96zM334 172v-66h48v66z" fill="#14365F"/><g fill="#FFD27A"><path d="M32 124h9v12h-9zM50 124h9v12h-9zM88 98h8v12h-8zM102 122h8v12h-8zM294 92h9v12h-9zM310 116h9v12h-9zM346 120h9v12h-9zM364 120h9v12h-9z"/></g><path d="M200 172V84" stroke="#7AB317" stroke-width="7"/><path d="M172 78h56l-8 13h-40z" fill="#F88711"/><path d="M182 91h36l46 81H136z" fill="url(#cone)"/><g fill="none" stroke="#9CC4EC" stroke-width="5" stroke-linecap="round"><path d="M184 62a22 22 0 0 1 32 0M171 48a40 40 0 0 1 58 0M158 34a58 58 0 0 1 84 0"/></g><g fill="none" stroke="#9CC4EC" stroke-width="2.5" stroke-dasharray="3 8" stroke-linecap="round"><path d="M158 74L98 76M242 74l62-6"/></g><circle cx="98" cy="76" r="7" fill="#7AB317"/><circle cx="305" cy="67" r="7" fill="#7AB317"/></svg>
+<div style="padding:22px 24px 26px"><h3 style="margin:0 0 6px;font:700 20px/1.25 Montserrat,sans-serif">Smart City</h3><p style="margin:0;color:#D3DFEE">Pilotage de l’éclairage et gestion à distance des équipements.</p></div></a>
+</div>
+<p style="margin:32px 0 0">Nous intervenons aussi sur l’éclairage LED tertiaire : bâtiments publics, bureaux et équipements.</p>
 </section>
 
-<section class="band" id="partenaires">
-  <div class="wrap">
-    <h2>Nos fabricants partenaires</h2>
-    <p class="lead">Des marques françaises et européennes, choisies pour leur fiabilité. Consultez leurs catalogues, puis contactez-nous pour une étude ou un chiffrage.</p>
-    <div class="tabs" id="tabs" role="group" aria-label="Filtrer par domaine"></div>
-    <div class="plist" id="plist"></div>
-  </div>
+<section id="methode" style="background:#7AB317;color:#071A33;padding:clamp(56px,7vw,96px) clamp(20px,5vw,72px)">
+<h2 style="margin:0 0 44px;max-width:760px;font:800 clamp(30px,3.6vw,48px)/1.12 Montserrat,sans-serif;letter-spacing:-.015em;text-wrap:balance">Notre accompagnement</h2>
+<ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px">
+<li style="border-top:3px solid #071A33;padding-top:18px"><h3 style="margin:0 0 8px;font:700 22px/1.25 Montserrat,sans-serif">1. Votre besoin</h3><p style="margin:0">Le lieu, les usages, les contraintes techniques et réglementaires.</p></li>
+<li style="border-top:3px solid #071A33;padding-top:18px"><h3 style="margin:0 0 8px;font:700 22px/1.25 Montserrat,sans-serif">2. Étude photométrique</h3><p style="margin:0">Calcul de l’éclairement et implantation des points lumineux.</p></li>
+<li style="border-top:3px solid #071A33;padding-top:18px"><h3 style="margin:0 0 8px;font:700 22px/1.25 Montserrat,sans-serif">3. Préconisation</h3><p style="margin:0">Les produits et les fabricants adaptés à votre projet, avec leur chiffrage.</p></li>
+<li style="border-top:3px solid #071A33;padding-top:18px"><h3 style="margin:0 0 8px;font:700 22px/1.25 Montserrat,sans-serif">4. Rendu 3D</h3><p style="margin:0">Une image du projet, de jour et de nuit, pour appuyer votre décision.</p></li>
+</ol>
 </section>
 
-<section class="band about" id="societe">
-  <div class="wrap agrid">
-    <div>
-      <h2>Candéliance-EPA</h2>
-      <p>Spécialiste de l'éclairage public, de la mise en valeur architecturale et de l'aménagement urbain et sportif, Candéliance accompagne les collectivités et les professionnels de la ville des Hauts-de-France depuis 1989. Depuis avril 2026, l'entreprise s'appelle Candéliance-EPA.</p>
-    </div>
-    <div>
-      <h3 style="font-size:20px;margin-bottom:16px">Nous travaillons pour</h3>
-      <ul>
-        <li>les communes et intercommunalités</li>
-        <li>les bureaux d'études et maîtres d'œuvre</li>
-        <li>les installateurs et entreprises de travaux publics</li>
-        <li>les aménageurs et gestionnaires d'équipements sportifs</li>
-      </ul>
-    </div>
-  </div>
+<section id="realisations" style="padding:clamp(56px,7vw,104px) clamp(20px,5vw,72px);display:flex;flex-direction:column;gap:36px">
+<div><h2 style="margin:0 0 12px;font:800 clamp(30px,3.6vw,48px)/1.12 Montserrat,sans-serif;letter-spacing:-.015em">Quelques réalisations</h2>
+<p style="margin:0;max-width:620px;font-size:18px">Des lieux équipés avec les produits de nos fabricants partenaires.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:36px 24px">
+<figure style="margin:0;flex:2 1 560px;min-width:0"><img loading="lazy" src="images/parc-nuit.jpg" alt="Allée de parc éclairée la nuit par des lanternes LED" style="display:block;width:100%;height:clamp(280px,33vw,450px);object-fit:cover;object-position:center bottom;border-radius:12px"><figcaption style="padding-top:14px"><span style="display:block;font:700 20px/1.3 Montserrat,sans-serif">Parc et aire de jeux</span>Lanternes LED sur mâts, Rosa</figcaption></figure>
+<figure style="margin:0;flex:1 1 300px;min-width:0"><img loading="lazy" src="images/parking-solaire.jpg" alt="Parking éclairé la nuit par des mâts solaires" style="display:block;width:100%;height:clamp(280px,33vw,450px);object-fit:cover;object-position:center;border-radius:12px"><figcaption style="padding-top:14px"><span style="display:block;font:700 20px/1.3 Montserrat,sans-serif">Parking</span>Éclairage solaire autonome, DW Windsor</figcaption></figure>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:36px 24px">
+<figure style="margin:0;flex:1 1 300px;min-width:0"><img loading="lazy" src="images/front-de-mer.jpg" alt="Promenade de bord de mer avec un mât équipé de projecteurs" style="display:block;width:100%;height:clamp(240px,27vw,370px);object-fit:cover;object-position:center;border-radius:12px"><figcaption style="padding-top:14px"><span style="display:block;font:700 20px/1.3 Montserrat,sans-serif">Front de mer</span>Mât, projecteurs et vidéoprotection, Azuly</figcaption></figure>
+<figure style="margin:0;flex:1 1 300px;min-width:0"><img loading="lazy" src="images/aire-fitness.jpg" alt="Appareils de fitness en extérieur" style="display:block;width:100%;height:clamp(240px,27vw,370px);object-fit:cover;object-position:center;border-radius:12px"><figcaption style="padding-top:14px"><span style="display:block;font:700 20px/1.3 Montserrat,sans-serif">Aire de fitness</span>Appareils de plein air, Fitpark</figcaption></figure>
+<figure style="margin:0;flex:1 1 300px;min-width:0"><img loading="lazy" src="images/acces-pietons-velos.jpg" alt="Entrée d’un site avec sélectif et passage pour vélos" style="display:block;width:100%;height:clamp(240px,27vw,370px);object-fit:cover;object-position:center;border-radius:12px"><figcaption style="padding-top:14px"><span style="display:block;font:700 20px/1.3 Montserrat,sans-serif">Accès piétons et vélos</span>Sélectif et barrière, Semco</figcaption></figure>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:36px 24px">
+<figure style="margin:0;flex:1 1 300px;min-width:0"><img loading="lazy" src="images/stade-nuit.jpg" alt="Terrain de sport éclairé la nuit" style="display:block;width:100%;height:clamp(240px,27vw,370px);object-fit:cover;object-position:left center;border-radius:12px"><figcaption style="padding-top:14px"><span style="display:block;font:700 20px/1.3 Montserrat,sans-serif">Terrain de sport</span>Projecteurs LED sur mâts galvanisés</figcaption></figure>
+<figure style="margin:0;flex:1 1 300px;min-width:0"><img loading="lazy" src="images/equipement-sportif.jpg" alt="Mâts d’éclairage le long d’une piste et d’un parking" style="display:block;width:100%;height:clamp(240px,27vw,370px);object-fit:cover;object-position:center;border-radius:12px"><figcaption style="padding-top:14px"><span style="display:block;font:700 20px/1.3 Montserrat,sans-serif">Équipement sportif</span>Mâts d’éclairage, Rosa</figcaption></figure>
+<figure style="margin:0;flex:1 1 300px;min-width:0"><img loading="lazy" src="images/videoprotection.jpg" alt="Mât de vidéoprotection entre deux immeubles" style="display:block;width:100%;height:clamp(240px,27vw,370px);object-fit:cover;object-position:center;border-radius:12px"><figcaption style="padding-top:14px"><span style="display:block;font:700 20px/1.3 Montserrat,sans-serif">Vidéoprotection</span>Mât de vidéoprotection, Azuly</figcaption></figure>
+</div>
 </section>
 
-<section class="band" id="contact">
-  <div class="wrap">
-    <h2>Parlons de votre projet</h2>
-    <p class="lead">Rénovation d'éclairage, aménagement d'une place, sécurisation d'un passage piéton : décrivez votre besoin, nous revenons vers vous sous 24 h.</p>
-    <div class="cgrid">
-      <div class="coord">
-        <div><b>Téléphone</b><a href="tel:+33320191100">03 20 19 11 00</a></div>
-        <div><b>E-mail</b><a href="mailto:candeliance@candeliance.fr">candeliance@candeliance.fr</a></div>
-        <div><b>Adresse</b><span>68 avenue Henri Barbusse<br>59990 Saultain</span></div>
-      </div>
-      <form id="f">
-        <div class="row">
-          <label>Nom et prénom<input name="nom" required autocomplete="name"></label>
-          <label>Collectivité ou société<input name="org" autocomplete="organization"></label>
-        </div>
-        <div class="row">
-          <label>E-mail<input name="mail" type="email" required autocomplete="email"></label>
-          <label>Téléphone<input name="tel" type="tel" autocomplete="tel"></label>
-        </div>
-        <label>Domaine<select name="dom" id="dom"></select></label>
-        <label>Votre projet<textarea name="txt" required placeholder="Lieu, nombre de points lumineux, délais…"></textarea></label>
-        <button class="btn o" type="submit" style="justify-self:start">Envoyer ma demande</button>
-        <p id="msg" role="status"></p>
-      </form>
-    </div>
-  </div>
+<section id="catalogue" style="background:#071A33;color:#fff;padding:clamp(56px,7vw,104px) clamp(20px,5vw,72px);display:flex;flex-wrap:wrap;gap:48px 80px;align-items:center">
+<div style="flex:0 1 300px;min-width:240px;margin:0 auto"><a href="catalogue.html" style="display:block"><img loading="lazy" src="images/couverture-catalogue.jpg" alt="Couverture du catalogue produits Candeliance 2026" style="display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 24px 50px rgba(0,0,0,.45)"></a></div>
+<div style="flex:1 1 440px;min-width:0">
+<h2 style="margin:0 0 16px;font:800 clamp(30px,3.6vw,48px)/1.12 Montserrat,sans-serif;letter-spacing:-.015em">Notre catalogue, et ceux de nos partenaires</h2>
+<p style="margin:0 0 26px;max-width:560px;font-size:18px;color:#D3DFEE">Notre sélection sur 60 pages : mâts, luminaires, éclairage solaire, contrôle d’accès et mobilier urbain.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href="catalogue.html" style="display:inline-block;background:#F88711;color:#071A33;text-decoration:none;font-weight:700;padding:15.5px 24px;border-radius:8px">Feuilleter le catalogue</a><a href="catalogue/Catalogue_Candeliance_2026.pdf" target="_blank" rel="noopener" download="Catalogue_Candeliance_2026.pdf" style="display:inline-block;border:1.5px solid #fff;color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:8px">Télécharger (PDF, 14&nbsp;Mo)</a></div>
+</div>
+<div id="partenaires" style="flex:1 1 100%;min-width:0;border-top:1.5px solid #2B4A73;padding-top:48px">
+<h3 style="margin:0 0 20px;font:700 clamp(24px,2.4vw,32px)/1.2 Montserrat,sans-serif">Les catalogues de nos partenaires</h3>
+<div role="group" aria-label="Filtrer par domaine" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px">
+<button type="button" class="filtre" aria-pressed="true">Tous</button>
+<button type="button" class="filtre" aria-pressed="false">Éclairage public et solaire</button>
+<button type="button" class="filtre" aria-pressed="false">Aménagement urbain et sportif</button>
+<button type="button" class="filtre" aria-pressed="false">Passages piétons</button>
+<button type="button" class="filtre" aria-pressed="false">Énergie et contrôle d’accès</button>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(max(150px,22%),1fr));gap:16px">
+<a class="partenaire" data-cat="Aménagement urbain et sportif" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQDD0_mMPS-5QKjeHCSpWEruAZnvE2WF40mWqPInTxzYnpY?e=Gb8YPD" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="3D_logo.png" onerror="this.onerror=null;this.src='images/logo-3dconcrete.png'" alt="3D Concrete" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Aménagement urbain et sportif</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Éclairage public et solaire" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQA8tngzm1jZTKd3IL-HTdlzAfnurbvIHdkLcu1BLLcKkEE?e=85jH4R" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_azuly.png" onerror="this.onerror=null;this.src='images/logo-azuly.png'" alt="Azuly" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Éclairage public et solaire</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Éclairage public et solaire" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQDe1CfYTff5TKq4kFjrmoVlAdEkKnsUij6krf9Lnk6BBtM?e=b5HVLt" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_dw%20windsor.png" onerror="this.onerror=null;this.src='images/logo-dw.png'" alt="DW Windsor" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Éclairage public et solaire</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Passages piétons" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQDu5gsdz_DaTYZjDhE49l39AZm6Jrp3TPsLCfqaLQ_t7Ws?e=azc8nE" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_ems.png" onerror="this.onerror=null;this.src='images/logo-ems.png'" alt="EMS" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Passages piétons</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Aménagement urbain et sportif" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQBY6W2vzIgASKyyUjsN8u1LAU2q3GGmZxc3rNM8RFVSjKU?e=8w7BBU" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_fitpark.png" onerror="this.onerror=null;this.src='images/logo-fitpark.png'" alt="Fitpark" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Aménagement urbain et sportif</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Aménagement urbain et sportif" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQAReRTKER0oTrLEol918ELiAdkXLfYgGplLxAshdb_8zuI?e=Yt5Yc4" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_guyon.png" onerror="this.onerror=null;this.src='images/logo-guyon.png'" alt="Guyon" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Aménagement urbain et sportif</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Énergie et contrôle d’accès" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQAfqrtq1iFkT6Nm2I3fsZP9AZnXLGTXeZs6KWFPLm933OE?e=K5bjSm" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_ipbe2.png" onerror="this.onerror=null;this.src='images/logo-ipbe.png'" alt="IPBE" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Énergie et contrôle d’accès</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Éclairage public et solaire" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQCCoIRs1wnzRYiqqYnZFlp5AYr1wjOE51wZD7WdbmvWDxk?e=0u7Q5A" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_lux2.png" onerror="this.onerror=null;this.src='images/logo-lux.png'" alt="Lux" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Éclairage public et solaire</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Éclairage public et solaire" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQDaF4LFcT3GSIkub3-rHIEkARNPfzSzj3tphmThL_bj2oM?e=EVvq8h" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_marcont.png" onerror="this.onerror=null;this.src='images/logo-marcont.png'" alt="Marcont" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Éclairage public et solaire</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Aménagement urbain et sportif" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQCLX4DMXiyHRZFBpY1AcMRgAWCt6XV7zt0rAepP4IrWnJI?e=GbCSbT" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_myway.png" onerror="this.onerror=null;this.src='images/logo-myway.png'" alt="MyWay" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Aménagement urbain et sportif</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Éclairage public et solaire" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQBHZv6S6_WxT7o5NPFOhPn5AcY8Le9wV6dqqDzDmDGZk7g?e=NVKKdt" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_rosa.png" onerror="this.onerror=null;this.src='images/logo-rosa.png'" alt="Rosa" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Éclairage public et solaire</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Éclairage public et solaire" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQBhqoWZIlcYQKlgn1mHai2IAe4nIdSj_i39Det0oH66jSw?e=vstClF" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_salvi.png" onerror="this.onerror=null;this.src='images/logo-salvi.png'" alt="Salvi" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Éclairage public et solaire</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Aménagement urbain et sportif" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQA_W4Nu355tSLHYGTpxDw1QAe4vAscoHGOyPwn1xC4efzg?e=fG06j8" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_semco.png" onerror="this.onerror=null;this.src='images/logo-semco.png'" alt="Semco" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Aménagement urbain et sportif</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Aménagement urbain et sportif" href="https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/IQCIHwQWTEnjQLXK9RQoVrMBAVa8Up1J_23BM5iIe2BByBY?e=76i3ct" target="_blank" rel="noopener" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_techni.png" onerror="this.onerror=null;this.src='images/logo-technibox.png'" alt="Techni’Box" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Aménagement urbain et sportif</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Ouvrir le catalogue</span></a>
+<a class="partenaire" data-cat="Éclairage public et solaire" href="#contact" style="display:flex;flex-direction:column;background:#fff;color:#0B2240;text-decoration:none;border-radius:10px;padding:18px"><img src="logo_umpi.png" onerror="this.onerror=null;this.src='images/logo-umpi.png'" alt="UMPI" style="display:block;width:100%;height:84px;object-fit:contain;box-sizing:border-box;padding:8px 6px"><span style="font-size:15px;line-height:1.4;margin-top:14px">Éclairage public et solaire</span><span style="margin-top:auto;padding-top:10px;font-weight:600;color:#46700A;text-decoration:underline;text-underline-offset:4px">Demander le catalogue</span></a>
+
+</div>
+</div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Candéliance-EPA · Éclairage public et aménagement urbain · Hauts-de-France</span>
-    <span><a href="#contact">Contact</a> · <a href="#mentions" onclick="document.getElementById('mentions').open=true">Mentions légales</a></span>
-  </div>
-  <details id="mentions">
-    <summary>Mentions légales et confidentialité</summary>
-    <p><b>Éditeur :</b> Candéliance-EPA, forme juridique : ______, capital : ______ €, siège : 68 avenue Henri Barbusse, 59990 Saultain. RCS : ______ · SIRET : ______ · TVA intracommunautaire : ______.</p>
-    <p><b>Directeur de la publication :</b> ______ · Contact : coquel.fabien@candeliance-epa.fr · 03 20 19 11 00.</p>
-    <p><b>Hébergeur :</b> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (GitHub Pages).</p>
-    <p><b>Données personnelles :</b> les informations envoyées via le formulaire servent uniquement à répondre à votre demande et ne sont jamais cédées à des tiers. Vous pouvez demander leur consultation, rectification ou suppression à l'adresse e-mail ci-dessus. Ce site ne dépose aucun cookie de suivi.</p>
-    <p><b>Marques :</b> les logos et catalogues des fabricants restent la propriété de leurs titulaires respectifs.</p>
-  </details>
+<section id="contact" style="padding:clamp(56px,7vw,104px) clamp(20px,5vw,72px);display:flex;flex-wrap:wrap;gap:48px 80px">
+<div style="flex:1 1 320px;min-width:0">
+<h2 style="margin:0 0 16px;font:800 clamp(30px,3.6vw,48px)/1.12 Montserrat,sans-serif;letter-spacing:-.015em">Parlons de votre projet</h2>
+<p style="margin:0 0 30px;font-size:18px">Décrivez votre besoin, nous revenons vers vous sous 24&nbsp;h.</p>
+<a href="tel:+33320191100" style="display:block;font:800 32px/1.3 Montserrat,sans-serif;color:#073364;text-decoration:none">03 20 19 11 00</a>
+<a href="mailto:candeliance@candeliance.fr" style="display:inline-block;padding:8px 0;font-weight:600">candeliance@candeliance.fr</a>
+<p style="margin:8px 0 0">68 avenue Henri Barbusse, 59990 Saultain</p>
+</div>
+<form id="formulaire" style="flex:1.4 1 420px;min-width:0;background:#fff;border-radius:12px;padding:clamp(22px,3vw,40px);box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px">
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Nom et prénom<input type="text" autocomplete="name" name="nom" required style="height:48px;box-sizing:border-box;width:100%;border:1.5px solid #7087A3;border-radius:8px;padding:0 14px;font:400 17px Inter,sans-serif"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Collectivité ou société<input type="text" autocomplete="organization" name="org" style="height:48px;box-sizing:border-box;width:100%;border:1.5px solid #7087A3;border-radius:8px;padding:0 14px;font:400 17px Inter,sans-serif"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">E-mail<input type="email" autocomplete="email" name="mail" required style="height:48px;box-sizing:border-box;width:100%;border:1.5px solid #7087A3;border-radius:8px;padding:0 14px;font:400 17px Inter,sans-serif"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Téléphone<input type="tel" autocomplete="tel" name="tel" style="height:48px;box-sizing:border-box;width:100%;border:1.5px solid #7087A3;border-radius:8px;padding:0 14px;font:400 17px Inter,sans-serif"></label>
+<label style="grid-column:1/-1;display:flex;flex-direction:column;gap:6px;font-weight:600">Domaine<select name="dom" style="height:48px;box-sizing:border-box;width:100%;border:1.5px solid #7087A3;border-radius:8px;padding:0 12px;background:#fff;color:#0B2240;font:400 17px Inter,sans-serif"><option>Éclairage des rues et des places</option><option>Éclairage des stades</option><option>Sécurisation des passages piétons</option><option>Mise en valeur architecturale</option><option>Aménagement urbain et mobilier</option><option>Éclairage solaire</option><option>Distribution d’énergie</option><option>Smart City</option><option>Éclairage LED tertiaire</option><option>Autre</option></select></label>
+<label style="grid-column:1/-1;display:flex;flex-direction:column;gap:6px;font-weight:600">Votre projet<textarea name="txt" required rows="5" placeholder="Lieu, nombre de points lumineux, délais…" style="box-sizing:border-box;width:100%;border:1.5px solid #7087A3;border-radius:8px;padding:12px 14px;font:400 17px/1.5 Inter,sans-serif;resize:vertical"></textarea></label>
+<button type="submit" style="grid-column:1/-1;justify-self:start;min-height:52px;border:0;border-radius:8px;background:#F88711;color:#071A33;font:700 17px Inter,sans-serif;padding:0 28px;cursor:pointer">Envoyer ma demande</button>
+<p id="msg" role="status" style="grid-column:1/-1;margin:0;font-weight:600;color:#46700A"></p>
+</form>
+</section>
+
+<footer style="background:#071A33;color:#D3DFEE;padding:36px clamp(20px,5vw,72px);font-size:15px">
+<div style="display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between"><span>© 2026 Candéliance-EPA · Éclairage public et aménagement urbain · Hauts-de-France</span><a href="#contact" style="color:#fff">Contact</a></div>
+<details id="mentions" style="margin-top:10px"><summary>Mentions légales et confidentialité</summary>
+<div style="max-width:820px">
+<p><strong>Éditeur :</strong> CANDELIANCE-EPA, société à responsabilité limitée (à associé unique) au capital de 1 000 €. Siège : 68 avenue Henri Barbusse, 59990 Saultain. RCS Valenciennes 102 916 251 · SIRET 102 916 251 00014 · TVA intracommunautaire FR93102916251.</p>
+<p><strong>Directeur de la publication :</strong> Fabien Coquel, gérant. Contact : candeliance@candeliance.fr · 03 20 19 11 00.</p>
+<p><strong>Hébergeur :</strong> GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (GitHub Pages).</p>
+<p><strong>Données personnelles :</strong> les informations envoyées via le formulaire servent uniquement à répondre à votre demande et ne sont jamais cédées à des tiers. Vous pouvez demander leur consultation, leur rectification ou leur suppression à l’adresse e-mail ci-dessus. Ce site ne dépose aucun cookie de suivi.</p>
+<p><strong>Marques et photos :</strong> les logos, photos et catalogues des fabricants restent la propriété de leurs titulaires respectifs.</p>
+</div></details>
 </footer>
-
+</div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Candéliance-EPA","url":"https://www.candeliance-epa.fr/","telephone":"+33320191100","email":"candeliance@candeliance.fr","image":"https://www.candeliance-epa.fr/images/parc-nuit.jpg","address":{"@type":"PostalAddress","streetAddress":"68 avenue Henri Barbusse","postalCode":"59990","addressLocality":"Saultain","addressCountry":"FR"},"areaServed":"Hauts-de-France"}
+</script>
 <script>
-{
-const I={
-light:'<path d="M14 40V12q0-4 6-4h10" stroke="#0f2747" stroke-width="3" fill="none"/><rect x="28" y="5" width="12" height="5" rx="2" fill="#0f2747"/><path d="M30 12l-6 22h20z" fill="#f28c1b" opacity=".35"/>',
-sun:'<circle cx="22" cy="22" r="8" fill="#f28c1b"/><g stroke="#f28c1b" stroke-width="3" stroke-linecap="round"><path d="M22 4v5M22 35v5M4 22h5M35 22h5M9 9l3 3M32 32l3 3M9 35l3-3M32 12l3-3"/></g>',
-bench:'<rect x="6" y="18" width="32" height="5" rx="2" fill="#3f9b4a"/><rect x="6" y="26" width="32" height="5" rx="2" fill="#0f2747"/><path d="M10 31v8M34 31v8" stroke="#0f2747" stroke-width="3"/>',
-smart:'<circle cx="22" cy="22" r="5" fill="#3f9b4a"/><g stroke="#0f2747" stroke-width="3" fill="none" stroke-linecap="round"><path d="M13 13a13 13 0 0 0 0 18M31 13a13 13 0 0 1 0 18M7 7a21 21 0 0 0 0 30M37 7a21 21 0 0 1 0 30"/></g>',
-led:'<path d="M14 6h16l-3 16H17z" fill="#f28c1b" opacity=".8"/><rect x="16" y="24" width="12" height="4" fill="#0f2747"/><rect x="17" y="30" width="10" height="4" fill="#0f2747"/><rect x="19" y="36" width="6" height="3" fill="#0f2747"/>',
-walk:'<g fill="#0f2747"><rect x="4" y="32" width="6" height="8"/><rect x="14" y="32" width="6" height="8"/><rect x="24" y="32" width="6" height="8"/><rect x="34" y="32" width="6" height="8"/></g><path d="M22 4l10 18H12z" fill="#f28c1b"/><path d="M22 11v6" stroke="#fff" stroke-width="3"/>',
-power:'<rect x="8" y="6" width="28" height="32" rx="3" fill="#0f2747"/><path d="M24 11l-8 12h6l-2 10 8-12h-6z" fill="#f28c1b"/>'};
-const E=[
-['light','Éclairage public et sportif','Solutions LED performantes et durables pour les rues, places et terrains de sport.'],
-['sun','Éclairage public solaire','Éclairage 100 % autonome, sans tranchée ni raccordement au réseau.'],
-['bench','Aménagement urbain','Mobilier et structuration des espaces publics, aires de jeux et de fitness.'],
-['smart','Smart City','Gestion intelligente des infrastructures et pilotage de l\'éclairage.'],
-['led','Éclairage LED tertiaire','Éclairage intérieur pour bâtiments publics, bureaux et équipements.'],
-['walk','Sécurisation des passages piétons','Passages piétons lumineux et signalisation dynamique.'],
-['power','Distribution d\'énergie','Bornes de distribution d\'énergie et contrôle d\'accès.']];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('exp').innerHTML=E.map(([i,t,d])=>`<article class="card"><svg viewBox="0 0 44 44" aria-hidden="true">${I[i]}</svg><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join('');
-const sp='https://candelianceepa-my.sharepoint.com/:b:/g/personal/coquel_fabien_candeliance-epa_fr/';
-const C={ecl:'Éclairage public et solaire',amg:'Aménagement urbain et sportif',sec:'Passages piétons',nrj:'Énergie et contrôle d\'accès'};
-const P=[
-['3D Concrete','amg','https://www.3dconcrete.fr','IQDD0_mMPS-5QKjeHCSpWEruAZnvE2WF40mWqPInTxzYnpY?e=Gb8YPD','3D_logo.png'],
-['Azuly','ecl','https://www.azuly.fr','IQA8tngzm1jZTKd3IL-HTdlzAfnurbvIHdkLcu1BLLcKkEE?e=85jH4R','logo_azuly.png'],
-['DW Windsor','ecl','https://www.dwwindsor.com','IQDe1CfYTff5TKq4kFjrmoVlAdEkKnsUij6krf9Lnk6BBtM?e=b5HVLt','logo_dw%20windsor.png'],
-['EMS','sec','','IQDu5gsdz_DaTYZjDhE49l39AZm6Jrp3TPsLCfqaLQ_t7Ws?e=azc8nE','logo_ems.png'],
-['Fitpark','amg','','IQBY6W2vzIgASKyyUjsN8u1LAU2q3GGmZxc3rNM8RFVSjKU?e=8w7BBU','logo_fitpark.png'],
-['Guyon','amg','','IQAReRTKER0oTrLEol918ELiAdkXLfYgGplLxAshdb_8zuI?e=Yt5Yc4','logo_guyon.png'],
-['IPBE','nrj','','IQAfqrtq1iFkT6Nm2I3fsZP9AZnXLGTXeZs6KWFPLm933OE?e=K5bjSm','logo_ipbe2.png'],
-['Lux','ecl','https://luxlighting.ma/','IQCCoIRs1wnzRYiqqYnZFlp5AYr1wjOE51wZD7WdbmvWDxk?e=0u7Q5A','logo_lux2.png'],
-['Marcont','ecl','','IQDaF4LFcT3GSIkub3-rHIEkARNPfzSzj3tphmThL_bj2oM?e=EVvq8h','logo_marcont.png'],
-['MyWay','amg','','IQCLX4DMXiyHRZFBpY1AcMRgAWCt6XV7zt0rAepP4IrWnJI?e=GbCSbT','logo_myway.png'],
-['Rosa','ecl','https://www.rosa.pl','IQBHZv6S6_WxT7o5NPFOhPn5AcY8Le9wV6dqqDzDmDGZk7g?e=NVKKdt','logo_rosa.png'],
-['Salvi','ecl','','IQBhqoWZIlcYQKlgn1mHai2IAe4nIdSj_i39Det0oH66jSw?e=vstClF','logo_salvi.png'],
-['Semco','amg','https://www.semco.fr','IQA_W4Nu355tSLHYGTpxDw1QAe4vAscoHGOyPwn1xC4efzg?e=fG06j8','logo_semco.png'],
-['Techni\'Box','amg','','IQCIHwQWTEnjQLXK9RQoVrMBAVa8Up1J_23BM5iIe2BByBY?e=76i3ct','logo_techni.png'],
-['UMPI','ecl','','','logo_umpi.png']];
-let cur='all';
-const tabs=document.getElementById('tabs'),list=document.getElementById('plist');
-const draw=()=>{
-  tabs.innerHTML=[['all','Tous']].concat(Object.entries(C)).map(([k,v])=>`<button class="tab" data-k="${k}" aria-pressed="${k===cur}">${esc(v)}</button>`).join('');
-  list.innerHTML=P.filter(p=>cur==='all'||p[1]===cur).map(([n,c,site,cat,img])=>`<article class="p">
-    <div class="logo"><img src="${img}" alt="${esc(n)}" loading="lazy" onerror="var s=document.createElement('strong');s.textContent=this.alt;this.replaceWith(s)"></div>
-    <small>${esc(C[c])}</small>
-    ${cat?`<a href="${sp+cat}" target="_blank" rel="noopener">Consulter le catalogue →</a>`:'<span class="soon">Catalogue sur demande</span>'}
-  </article>`).join('');
-};
-tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){cur=b.dataset.k;draw()}});
-draw();
-document.getElementById('dom').innerHTML=E.map(e=>`<option>${esc(e[1])}</option>`).join('')+'<option>Autre</option>';
-document.getElementById('f').addEventListener('submit',e=>{
-  e.preventDefault();const d=new FormData(e.target);
-  const body=`Nom : ${d.get('nom')}\nStructure : ${d.get('org')}\nE-mail : ${d.get('mail')}\nTéléphone : ${d.get('tel')}\nDomaine : ${d.get('dom')}\n\n${d.get('txt')}`;
-  location.href='mailto:coquel.fabien@candeliance-epa.fr?subject='+encodeURIComponent('Demande de projet – '+d.get('dom'))+'&body='+encodeURIComponent(body);
-  document.getElementById('msg').textContent='Votre messagerie va s\'ouvrir avec la demande pré-remplie. Si rien ne s\'ouvre, écrivez-nous à coquel.fabien@candeliance-epa.fr.';
-});
-}
+(function () {
+  // Adresse qui reçoit les demandes du formulaire
+  var DESTINATAIRE = 'coquel.fabien@candeliance-epa.fr';
+  var $ = function (id) { return document.getElementById(id); };
+  // Menu mobile
+  var burger = $('burger'), menu = $('menu-mobile');
+  function ouvrirMenu(o) { menu.hidden = !o; burger.setAttribute('aria-expanded', o); }
+  burger.addEventListener('click', function () { ouvrirMenu(menu.hidden); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) ouvrirMenu(false); });
+  // Jour / nuit
+  function jour(j) { $('accueil').classList.toggle('jour', j); $('b-jour').setAttribute('aria-pressed', j); $('b-nuit').setAttribute('aria-pressed', !j); }
+  $('b-jour').addEventListener('click', function () { jour(true); });
+  $('b-nuit').addEventListener('click', function () { jour(false); });
+  // Filtre des catalogues partenaires
+  var filtres = document.querySelectorAll('.filtre'), cartes = document.querySelectorAll('.partenaire');
+  filtres.forEach(function (f) {
+    f.addEventListener('click', function () {
+      var c = f.textContent;
+      filtres.forEach(function (x) { x.setAttribute('aria-pressed', x === f); });
+      cartes.forEach(function (p) { p.hidden = c !== 'Tous' && p.dataset.cat !== c; });
+    });
+  });
+  // Formulaire : ouvre la messagerie avec la demande pré-remplie
+  $('formulaire').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = new FormData(e.target);
+    var corps = 'Nom : ' + d.get('nom') + '\nStructure : ' + d.get('org') + '\nE-mail : ' + d.get('mail') + '\nTéléphone : ' + d.get('tel') + '\nDomaine : ' + d.get('dom') + '\n\n' + d.get('txt');
+    location.href = 'mailto:' + DESTINATAIRE + '?subject=' + encodeURIComponent('Demande de projet - ' + d.get('dom')) + '&body=' + encodeURIComponent(corps);
+    $('msg').textContent = 'Votre messagerie va s\u2019ouvrir avec la demande pré-remplie. Si rien ne s\u2019ouvre, écrivez-nous à candeliance@candeliance.fr ou appelez le 03 20 19 11 00.';
+  });
+})();
 </script>
 </body>
 </html>
